@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+    * *Note: If you haven't set up Tailwind CSS in this new folder, you might see plain styles. For a quick fix without complex setup, you can add `<script src="https://cdn.tailwindcss.com"></script>` to your `index.html` head.*
